@@ -1,8 +1,9 @@
 # HOI4 Mod Thumbnail Manager
 
 ## Important
-- Close the Paradox Launcher before applying changes.
 - The application modifies the launcher database.
+- Close the Paradox Launcher before applying changes.
+- NOTE: The thumbnail changer does NOT work for mods downloaded via Steam workshop or Paradox launcher
 - The selected image must be inside the mod folder.
 - The app adds or updates `picture=` in `descriptor.mod` only when needed.
 - A temporary backup is created before modification.
